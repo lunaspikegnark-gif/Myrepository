@@ -1,17 +1,25 @@
-# itma_gestion_etudiants
+# ITMA — Application de Gestion des Étudiants
 
-A new Flutter project.
+Application développée avec **Flutter** pour la gestion des dossiers étudiants de l'**Institut Privé Africain de Technologies et de Management (ITMA)**, avec sauvegarde locale persistante via `shared_preferences`.
 
-## Getting Started
+## Fonctionnalités
 
-This project is a starting point for a Flutter application.
+- Affichage de la liste des étudiants et de la moyenne générale
+- Ajout et modification d'un étudiant via un formulaire validé
+- Suppression avec confirmation
+- Recherche par nom, prénom ou matricule
+- Filtrage par filière
+- Sauvegarde locale automatique (`shared_preferences`)
 
-A few resources to get you started if this is your first Flutter project:
+## Structure du projet
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- `pubspec.yaml` : dépendances du projet (`flutter`, `shared_preferences`)
+- `lib/main.dart` : écran principal, gestion CRUD et stockage local
+- `lib/etudiant.dart` : modèle de données `Etudiant` (`toJson` / `fromJson`)
+- `lib/formulaire_etudiant.dart` : formulaire d'ajout et de modification
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Lancer le projet
+
+```bash
+flutter pub get
+flutter run
